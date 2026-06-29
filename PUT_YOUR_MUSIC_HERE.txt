@@ -1,0 +1,6 @@
+Put your song file in this folder.
+
+Name it: every-breath-you-take.mp3
+(or keep your own filename and update the <source> tag in index.html)
+
+See README.md in the project root for full instructions.
